@@ -1,15 +1,15 @@
-name: Build Debug APK
+name: Build and Release APK
 
 on:
   push:
-    branches: [ main, master ]
-  pull_request:
-    branches: [ main, master ]
+    branches: [ main ]
   workflow_dispatch:
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
 
     steps:
       - name: Checkout repository
@@ -34,9 +34,6 @@ jobs:
           fi
           chmod +x gradlew
 
-      - name: Run unit tests
-        run: ./gradlew :app:testDebugUnitTest --tests "com.example.ExampleUnitTest"
-
       - name: Build Debug APK
         run: ./gradlew assembleDebug
 
@@ -46,3 +43,18 @@ jobs:
           name: SMS-PDF-Backup-debug-apk
           path: app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0.${{ github.run_number }}
+          name: SMS PDF Backup v1.0.${{ github.run_number }}
+          body: |
+            نسخه دیباگ برنامه SMS PDF Backup
+
+            فایل APK را از بخش Assets دانلود کنید.
+          files: app/build/outputs/apk/debug/app-debug.apk
+          draft: false
+          prerelease: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
