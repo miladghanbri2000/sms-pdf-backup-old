@@ -2,6 +2,10 @@
 
 اپلیکیشن اندرویدی تمام‌فارسی (RTL) برای بایگانی پیامک‌ها و تاریخچه تماس‌ها و تبدیل آن‌ها به فایل‌های PDF خوانا و قابل چاپ، با پشتیبانی کامل از تقویم شمسی و فونت وزیرمتن.
 
+## دانلود
+
+آخرین نسخه را از صفحه **[Releases](https://github.com/miladghanbri2000/sms-pdf-backup/releases)** دانلود کنید.
+
 ## امکانات
 
 - **ورود سوابق**
@@ -28,41 +32,3 @@
 
 این نسخه هیچ دسترسی به `READ_SMS` یا `READ_CALL_LOG` درخواست نمی‌کند.  
 تنها دسترسی اختیاری `READ_CONTACTS` است که فقط برای تطبیق نام مخاطبین استفاده می‌شود.
-
-## ساخت APK
-
-### با GitHub Actions
-پس از push به مخزن، workflow به‌صورت خودکار APK را می‌سازد.  
-از تب **Actions** فایل را از بخش Artifacts دانلود کنید.
-
-### با Android Studio / Gradle
-
-```bash
-base64 -d debug.keystore.base64 > debug.keystore
-cp .env.example .env
-./gradlew assembleDebug
-```
-
-خروجی:
-```
-app/build/outputs/apk/debug/app-debug.apk
-```
-
-## ساختار پروژه
-
-```text
-app/src/main/java/com/example/
-├── MainActivity.kt
-├── data/
-│   ├── contacts/
-│   ├── filter/
-│   ├── local/
-│   ├── model/
-│   ├── parser/
-│   └── pdf/
-├── ui/
-│   ├── components/
-│   ├── screens/
-│   └── theme/
-└── util/JalaliCalendar.kt
-```
