@@ -1,0 +1,6 @@
+{
+  "name": "SMS PDF Backup",
+  "description": "مدیریت، دسته‌بندی و خروجی PDF از سوابق پیامک و تماس با تقویم شمسی و جستجوی مخاطبین",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

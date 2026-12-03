@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">SMS PDF Backup</string>
+
+    <!-- Navigation -->
+    <string name="nav_records">سوابق</string>
+    <string name="nav_contacts">مخاطبین</string>
+    <string name="nav_backups">پشتیبان‌ها</string>
+
+    <!-- Screen Titles & Actions -->
+    <string name="title_app_header">SMS PDF Backup</string>
+    <string name="subtitle_app_header">بایگانی پیامک و تماس با خروجی PDF</string>
+    <string name="action_export_pdf">خروجی PDF</string>
+    <string name="action_import_file">ورود فایل بکاپ</string>
+    <string name="action_add_record">ثبت سابقه جدید</string>
+    <string name="action_sync_contacts">تطبیق نام مخاطبین</string>
+    <string name="action_pick_contact">انتخاب از مخاطبین</string>
+    <string name="action_clear_filters">حذف فیلترها</string>
+    <string name="action_share">اشتراک‌گذاری</string>
+    <string name="action_save_as">ذخیره در گوشی</string>
+    <string name="action_preview">مشاهده PDF</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_back">بازگشت</string>
+    <string name="action_close">بستن</string>
+    <string name="action_save">ذخیره</string>
+    <string name="action_cancel">انصراف</string>
+    <string name="action_apply">اعمال فیلتر</string>
+
+    <!-- Filter Labels -->
+    <string name="search_hint">جستجوی نام مخاطب، شماره یا متن پیام...</string>
+    <string name="filter_all">همه</string>
+    <string name="filter_sms">پیامک‌ها</string>
+    <string name="filter_calls">تماس‌ها</string>
+    <string name="date_all">همه تاریخ‌ها</string>
+    <string name="date_today">امروز</string>
+    <string name="date_last_7">۷ روز اخیر</string>
+    <string name="date_last_30">۳۰ روز اخیر</string>
+    <string name="date_this_month">این ماه</string>
+    <string name="date_custom">بازه دلخواه</string>
+
+    <!-- Record Types -->
+    <string name="type_sms_received">پیامک دریافتی</string>
+    <string name="type_sms_sent">پیامک ارسالی</string>
+    <string name="type_call_incoming">تماس ورودی</string>
+    <string name="type_call_outgoing">تماس خروجی</string>
+    <string name="type_call_missed">تماس بی‌پاسخ</string>
+    <string name="unknown_contact">مخاطب ناشناس</string>
+
+    <!-- Empty States & Info -->
+    <string name="empty_records_title">هنوز سابقه‌ای ثبت یا وارد نشده است</string>
+    <string name="empty_records_desc">فایل بکاپ (XML، CSV، JSON یا TXT) را وارد کنید، متن پیام را بچسبانید یا سابقه جدید ثبت کنید؛ سپس بر اساس تاریخ خورشیدی و مخاطب فیلتر کرده و خروجی PDF منظم و جداگانه برای هر چت بسازید.</string>
+    <string name="empty_contacts_title">مخاطبی برای نمایش وجود ندارد</string>
+    <string name="empty_contacts_desc">پس از ورود یا ثبت سوابق ارتباطی، خلاصه پیامک‌ها و تماس‌های هر مخاطب در اینجا دسته‌بندی می‌شود.</string>
+    <string name="empty_backups_title">هنوز فایل PDF ساخته نشده است</string>
+    <string name="empty_backups_desc">با استفاده از دکمه «خروجی PDF» در تب سوابق، فایل پشتیبان قابل چاپ و اشتراک‌گذاری بسازید.</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_hero_illustration">تصویر بایگانی و پشتیبان‌گیری سوابق ارتباطی</string>
+    <string name="cd_call_contact">برقراری تماس با مخاطب</string>
+    <string name="cd_message_contact">ارسال پیامک به مخاطب</string>
+    <string name="cd_delete_record">حذف این سابقه</string>
+    <string name="cd_theme_toggle">تغییر حالت روشن و تاریک</string>
+    <string name="cd_export_contact_pdf">خروجی PDF اختصاصی این مخاطب</string>
+</resources>
